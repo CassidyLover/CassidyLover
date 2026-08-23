@@ -23,7 +23,6 @@ $\tiny\color{#42608e}{\textsf{ᴘɪᴄᴍɪx ᴍᴀᴅᴇ ʙʏ ᴍᴇ.}}$
 ![4c66d91ca16e409d595ba6243e5fc08c](https://img1.picmix.com/output/pic/normal/3/9/4/7/13907493_1a937.gif)
 $\tiny\color{#42608e}{\textsf{ᴘɪᴄᴍɪx ᴍᴀᴅᴇ ʙʏ ᴍᴇ.}}$
 ## <p align="center">$\Large\color{#8b171a}{\textsf{❌𝑫𝑵𝑰❌}}$
-<p align="center">$\Large\color{#8b171a}{\textsf{𝐈 𝐁𝐥𝐨𝐜𝐤 𝐩𝐞𝐫𝐦𝐚𝐦𝐞𝐧𝐭𝐥𝐲/𝐟𝐫𝐞𝐞𝐥𝐲 𝐢𝐟 𝐢 𝐬𝐞𝐞 𝐚𝐧𝐲 𝐨𝐟 𝐲𝐨𝐮 𝐢𝐧 𝐦𝐲 𝐬𝐢𝐠𝐡𝐭!}}$
 
 ##
 <p align="center">$\Large\color{#8b171a}{\textsf{› 𝑯𝒐𝒎𝒐-/𝑻𝒓𝒂𝒏𝒔𝒑𝒉𝒐𝒃,𝒂𝒈𝒂𝒊𝒏𝒔𝒕 𝑸𝒖𝒆𝒆𝒓𝒔}..}$
