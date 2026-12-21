@@ -17,6 +17,9 @@ $\color{#798cb7}{\textsf{💙 › 𝚆𝟸𝙸!! - 𝚆𝚑𝚒𝚜𝚙 𝚝𝚘
 
 $\color{#798cb7}{\textsf{[𝙱𝚎 𝚙𝚊𝚝𝚒𝚎𝚗𝚝 𝚠𝚒𝚝𝚑 𝚖𝚎, 𝚜𝚘𝚖𝚎𝚝𝚒𝚖𝚎𝚜 𝚒𝚖 𝚘𝚏𝚏-𝚝𝚊𝚋 𝚍𝚞𝚎 𝚒 𝚙𝚕𝚊𝚢 𝙶𝚊𝚖𝚎𝚜 𝚘𝚛 𝚒𝚖 𝚓𝚞𝚜𝚝 𝚟𝚎𝚛𝚢 𝚋𝚞𝚜𝚢!]}}$
 
+$\tiny{\textsf{Block me if you hate all my stuff. i couldn't care less. blocking is for free. :)}}$
+
+
 ##
 
 <p align="right"> <img src="https://img1.picmix.com/output/pic/normal/7/8/7/1/13911787_b7cfd.gif" width="200" />
